@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "flux-ai-plugin",
+  "name": "flux-ai-plugin",
+  "version": "0.1.0",
+  "apiVersion": "1",
+  "description": "A Flux AI assistant plugin — placeholder skeleton.",
+  "entry": "dist/main.js",
+  "activationEvents": [
+    "onVaultOpen"
+  ],
+  "requiredPermissions": [
+    "ui.view",
+    "network.fetch"
+  ],
+  "optionalPermissions": [],
+  "contributes": {
+    "commands": [
+      {
+        "id": "flux-ai-plugin.refresh",
+        "title": "Refresh AI panel"
+      }
+    ],
+    "views": [
+      {
+        "id": "flux-ai-plugin.panel",
+        "title": "Flux AI",
+        "entry": "dist/view.html",
+        "location": "right-sidebar",
+        "icon": "sparkles"
+      }
+    ]
+  }
+}

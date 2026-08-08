@@ -1,0 +1,5 @@
+dist/
+.plugin-build/
+*.flux-plugin
+node_modules/
+.envbackend.log

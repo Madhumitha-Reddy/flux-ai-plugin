@@ -1,0 +1,15 @@
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+✅ Server is running on http://localhost:3000
+🤖 Configured to use Ollama model: llama3.2:1b
+backend received request with message: Hello, introduce yourself
+Ollama request started using model: llama3.2:1b at http://localhost:11434
+Ollama Error: 48 |         stream: false
+49 |       })
+50 |     });
+51 | 
+52 |     if (!response.ok) {
+53 |       throw new Error(`Ollama API responded with status ${response.status}`);
+                     ^
+error: Ollama API responded with status 404
+      at <anonymous> (/Users/madhumithareddyjinna/flux-ai-plugin/server/index.ts:53:17)
+
