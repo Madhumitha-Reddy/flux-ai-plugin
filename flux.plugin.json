@@ -4,14 +4,15 @@
   "name": "flux-ai-plugin",
   "version": "0.1.0",
   "apiVersion": "1",
-  "description": "A Flux AI assistant plugin — placeholder skeleton.",
+  "description": "A Flux AI assistant plugin with model provider integration.",
   "entry": "dist/main.js",
   "activationEvents": [
     "onVaultOpen"
   ],
   "requiredPermissions": [
     "ui.view",
-    "network.fetch"
+    "ai.providers",
+    "ai.chat"
   ],
   "optionalPermissions": [],
   "contributes": {
