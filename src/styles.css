@@ -60,3 +60,29 @@ body {
   text-rendering: optimizeLegibility;
 }
 button, input { font: inherit; }
+
+/* Add-files button tooltip */
+.add-files-btn {
+  position: relative;
+}
+.add-files-btn::after {
+  content: "Add files";
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%) scale(0.92);
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--foreground);
+  color: var(--background);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.add-files-btn:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}

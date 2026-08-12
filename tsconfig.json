@@ -11,9 +11,16 @@
     "baseUrl": ".",
     "ignoreDeprecations": "6.0",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": [
+        "src/*"
+      ]
     },
-    "types": ["bun", "node", "react", "react-dom"],
+    "types": [
+      "bun",
+      "node",
+      "react",
+      "react-dom"
+    ],
     "strict": true,
     "noEmit": true
   },
